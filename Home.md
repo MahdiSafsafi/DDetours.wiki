@@ -134,7 +134,7 @@ begin
   // ...
   NotRecursive := EnterRecursiveSection(TrampolineSomeFunction);
   try
-    if Recursive then
+    if NotRecursive then
     begin
 	  // no recursion:
 	  Result := InternalFunction(Params);
