@@ -9,7 +9,7 @@ In order to run your hook correctly, you must follow the following rules:
 * Intercept procedure must have the same original procedure signature. That means same parameters (types) and same calling convention.
 * When hooking Delphi Object/COM Object, the first parameter of the InterceptProc/Trampoline must be a pointer to that object, that's what we call **Self**.
 * When doing multi-hooks, each hook needs its own NextHook/Trampoline function.
-* When building a multi-thread application, inserting/removing hooks should be doe inside BeginTransaction/EndTransaction frame. 
+* When building a multi-thread application, inserting/removing hooks should be done inside BeginTransaction/EndTransaction frame. 
 * Never try to call the original function directly inside Intercept function as this may result in a recursive call. Always use NextHook/Trampoline function.
 * Use EnterRecursiveSection/ExitRecursiveSection when calling a function that may call internally the original function.
 
